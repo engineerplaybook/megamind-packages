@@ -1,7 +1,7 @@
 {
   "name": "@engineerplaybook/design-system",
-  "version": "0.0.1",
-  "description": "A collection of React components for demonstrating performance optimization techniques.",
+  "version": "0.1.0",
+  "description": "Engineer Playbook design system — shared components, tokens, and design guides for all apps.",
   "author": "Anmol Thukral",
   "license": "MIT",
   "repository": {
